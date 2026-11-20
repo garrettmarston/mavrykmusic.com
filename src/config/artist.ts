@@ -184,7 +184,7 @@ export const latestRelease: LatestReleaseConfig = {
   tagline: "OUT NOW!",
   releaseType: "NEW SINGLE",
   title: "",
-  image: "/images/Sink or Swim Cover Art.jpg",
+  image: "/images/Sink or Swim Cover Art.jpeg",
   imageAlt: "Sink or Swim",
   streamingLinks: [
     { label: "Listen Now!", url: "https://open.spotify.com/track/14eDtzZbbQfGQelMCd9KXw?si=8d4936bb8d6b4bd7" },
