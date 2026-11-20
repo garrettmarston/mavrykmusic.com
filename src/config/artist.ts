@@ -184,10 +184,10 @@ export const latestRelease: LatestReleaseConfig = {
   tagline: "OUT NOW!",
   releaseType: "NEW SINGLE",
   title: "",
-  image: "/images/I Was Wrong Cover Art.jpg",
-  imageAlt: "I Was Wrong",
+  image: "/images/Sink or Swim Cover Art.jpg",
+  imageAlt: "Sink or Swim",
   streamingLinks: [
-    { label: "Listen Now!", url: "https://open.spotify.com/track/3gnzHVhkWFNPpD180SThV9?si=28f2dfad29c24b58" },
+    { label: "Listen Now!", url: "https://open.spotify.com/track/14eDtzZbbQfGQelMCd9KXw?si=8d4936bb8d6b4bd7" },
   ],
 };
 
