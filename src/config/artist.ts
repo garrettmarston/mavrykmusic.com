@@ -229,7 +229,7 @@ export const newsletter: NewsletterConfig = {
 /** [REQUIRED] About section */
 export const about: AboutConfig = {
   heading: "About",
-  bio: "<p>MAVRYK is an American producer carving out a signature lane in the bass music scene with a hybrid sound rooted in nostalgic rocktronic and euphoric melodic bass. He has drawn immediate stamps of approval from some of the scene’s biggest names: taking first place in an official Culture Code remix competition and a NURKO remix competition with co-producer TELLENIAL. He’s received multiple airplays on Adventure Club’s Superheroes Anonymous Radio, AirwaveMusicTV, and many radio stations worldwide. Backed by an expanding catalog on Sizeland Records, Spiration Records, and Stardust Records, MAVRYK is built for fans of Illenium, Dabin, Said The Sky, and William Black.</p>",
+  bio: "<p>MAVRYK is a Northern California-based producer, songwriter, and guitarist blending nostalgic rocktronic instruments with euphoric melodic bass. He has earned major stamps of approval across the scene, taking 1st place alongside co-producer TELLENIAL in official remix competitions for both Culture Code and NURKO, along with receiving support from Adventure Club’s Superheroes Anonymous Radio and AirwaveMusicTV. Rapidly gaining momentum with official remixes and a catalog spanning many respected melodic bass labels, MAVRYK’s emotional songwriting and euphoric drops are perfectly coded for fans of Illenium, Dabin, Said The Sky, and William Black.</p>",
   image: "/images/Avatar2.PNG",
   imageAlt: "MAVRYK",
 
