@@ -184,10 +184,10 @@ export const latestRelease: LatestReleaseConfig = {
   tagline: "OUT NOW!",
   releaseType: "NEW SINGLE",
   title: "",
-  image: "/images/Sink or Swim Cover Art.jpeg",
-  imageAlt: "Sink or Swim",
+  image: "/images/Worth It Cover Art.jpg",
+  imageAlt: "Worth It",
   streamingLinks: [
-    { label: "Listen Now!", url: "https://open.spotify.com/track/14eDtzZbbQfGQelMCd9KXw?si=8d4936bb8d6b4bd7" },
+    { label: "Listen Now!", url: "https://open.spotify.com/track/0TZmuSXRrOEe5KMufkw6VC?si=d8f965462fe24b36" },
   ],
 };
 
